@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract visualization of data networks.",
+      "imageUrl": "https://images.unsplash.com/photo-1584291527908-033f4d6542c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3NjE0MDQ5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "project-2",
+      "description": "Modern and sleek user interface for a mobile application.",
+      "imageUrl": "https://images.unsplash.com/photo-1761305135319-70b8dbde3525?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcHAlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzYxNDY2MjE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app interface"
+    },
+    {
+      "id": "project-3",
+      "description": "Dynamic branding for a tech startup.",
+      "imageUrl": "https://images.unsplash.com/photo-1750056393331-82e69d28c9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwYnJhbmRpbmd8ZW58MHx8fHwxNzYxNDk1MDcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech branding"
+    },
+    {
+      "id": "project-4",
+      "description": "Interactive 3D model on a website.",
+      "imageUrl": "https://images.unsplash.com/photo-1758523670550-223a01cd7764?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnRlcmFjdGl2ZSUyMDNkfGVufDB8fHx8MTc2MTQ5NTA3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interactive 3d"
+    },
+    {
+      "id": "project-5",
+      "description": "E-commerce platform with a clean layout.",
+      "imageUrl": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlY29tbWVyY2UlMjB3ZWJzaXRlfGVufDB8fHx8MTc2MTQyMDM3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce website"
+    },
+    {
+      "id": "project-6",
+      "description": "Conceptual art for a futuristic video game.",
+      "imageUrl": "https://images.unsplash.com/photo-1630921863029-b3abdbf5758b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb25jZXB0JTIwYXJ0fGVufDB8fHx8MTc2MTQ5NTA3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concept art"
+    }
+  ]
 }
