@@ -27,22 +27,21 @@ export function AnimateOnScroll({
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             setIsInView(true);
-            if(ref.current) {
-                observer.unobserve(ref.current);
-            }
+            observer.unobserve(entry.target);
           }
         });
       },
       { threshold }
     );
 
-    if (ref.current) {
-      observer.observe(ref.current);
+    const currentRef = ref.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (ref.current) {
-        observer.unobserve(ref.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, [threshold]);
